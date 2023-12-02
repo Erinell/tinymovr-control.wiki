@@ -40,7 +40,7 @@ while (expression) {
 ```
 
 ### Other
-#### Comment
+#### Comments
 ```javascript
 // commented
 ```
