@@ -1,5 +1,5 @@
-An improved version of [ArekX](https://github.com/ArekX/javascript-interpreter-example) interpreter used to create macros.
 
+An improved version of [ArekX](https://github.com/ArekX/javascript-interpreter-example) interpreter used to create macros.
 ### Variables
 ```typescript
 variable = value: string | number;
@@ -31,7 +31,7 @@ if (expression) {
 ```
 
 ### Loops
-##### /!\ Loops are limited to 1000 operations for security reason.
+**/!\ Loops are limited to 1000 operations for security reason.**
 #### `while`
 ```javascript
 while (expression) {
@@ -62,3 +62,4 @@ Trigger a function that send a request to the device.
 ```typescript
 send(endpoint: string, value: string | number | null);
 ```
+
