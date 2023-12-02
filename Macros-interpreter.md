@@ -1,6 +1,5 @@
-# Interpreter
-
 An improved version of [ArekX](https://github.com/ArekX/javascript-interpreter-example) interpreter used to create macros.
+
 ### Variables
 ```typescript
 variable = value: string | number;
